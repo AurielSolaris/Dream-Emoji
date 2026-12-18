@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Nerd face (light)</title>
+  <defs>
+    <linearGradient id="shade" x1="0" y1="0" x2=".22" y2="1">
+      <stop stop-color="#713000" stop-opacity="0"/>
+      <stop offset=".68" stop-color="#713000" stop-opacity=".03"/>
+      <stop offset="1" stop-color="#713000" stop-opacity=".36"/>
+    </linearGradient>
+    <path id="hand" d="M185 113 V44 A12 12 0 0 1 209 44 V86 Q220 80 226 93 Q239 89 242 105 Q251 107 250 122 L248 151 Q247 163 238 173 V190 Q238 195 232 195 H195 Q189 195 189 189 V174 Q169 154 169 127 Q169 115 185 113Z"/>
+    <path id="lens" d="M28 114 Q28 105 43 104 Q67 101 83 108 Q91 112 88 127 L84 143 Q81 155 62 155 H55 Q36 155 33 140Z"/>
+  </defs>
+  <g transform="translate(0 19) scale(.85)">
+  <circle cx="100" cy="135" r="93" stroke="#12141b" stroke-width="12" fill="#ffdfc4"/>
+  <g stroke="#12141b" stroke-width="10" stroke-linejoin="round">
+    <path d="M17 108 L34 109 M85 116 Q100 110 115 116 M166 109 L183 108" fill="none"/>
+    <g fill="#fff" fill-opacity=".18">
+      <use href="#lens"/>
+      <use href="#lens" transform="translate(200 0) scale(-1 1)"/>
+    </g>
+  </g>
+  <g fill="#361f19">
+    <ellipse cx="68" cy="129" rx="9" ry="14"/>
+    <ellipse cx="132" cy="129" rx="9" ry="14"/>
+    <path fill="#39171c" d="M55 167 Q100 191 145 167 Q100 222 55 167"/>
+  </g>
+  <path fill="#fff" stroke="#301c19" stroke-width="3.5" stroke-linejoin="round" d="M81 177 Q100 181 119 177 V191 Q119 204 100 200 Q81 204 81 191Z M100 180 V200"/>
+  </g>
+  <g transform="translate(38 13) scale(.85)">
+  <use href="#hand" fill="#ffdfc4"/>
+  <use href="#hand" fill="url(#shade)" stroke="#12141b" stroke-width="9" stroke-linejoin="round"/>
+  <g fill="none" stroke="#12141b" stroke-width="7" stroke-linecap="round">
+    <path d="M209 84 V111 M226 93 V118 M242 105 L241 123"/>
+    <path d="M182 113 L201 110 C217 108 219 128 204 131 L194 134"/>
+  </g>
+  </g>
+</svg>

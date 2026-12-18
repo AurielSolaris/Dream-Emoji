@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Smiling face with horns</title>
+  <defs>
+    <radialGradient id="face" cx="50%" cy="68%" r="62%">
+      <stop stop-color="#ec9cea"/>
+      <stop offset=".42" stop-color="#c55bcd"/>
+      <stop offset=".77" stop-color="#9216a5"/>
+      <stop offset="1" stop-color="#650979"/>
+    </radialGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="#e596e5" stop-opacity=".82"/>
+      <stop offset=".46" stop-color="#dc70e6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="horn" x2=".65" y2=".8">
+      <stop stop-color="#b058bf"/>
+      <stop offset=".55" stop-color="#70147e"/>
+      <stop offset="1" stop-color="#3f074e"/>
+    </linearGradient>
+    <path id="tip" d="M43 94 Q11 69 12 16 Q41 34 85 39Z"/>
+    <g id="eye">
+      <path d="M65 101 Q83 106 99 122"/>
+      <path d="M96 124 V142" stroke-width="20"/>
+    </g>
+  </defs>
+  <g stroke="#190c22" stroke-width="13" stroke-linejoin="round" fill="url(#horn)">
+    <use href="#tip"/>
+    <use href="#tip" transform="translate(256 0) scale(-1 1)"/>
+  </g>
+  <circle cx="128" cy="133" r="110" fill="url(#face)"/>
+  <circle cx="128" cy="133" r="110" fill="url(#light)" stroke="#190c22" stroke-width="14"/>
+  <g stroke="#190c22" fill="none" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#eye"/>
+    <use href="#eye" transform="translate(256 0) scale(-1 1)"/>
+    <path d="M83 173 Q128 215 173 173"/>
+  </g>
+</svg>

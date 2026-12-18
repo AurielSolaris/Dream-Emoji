@@ -1,10 +1,19 @@
-# Dream Emojis v0.1.0
+# Dream Emojis v0.1.1
 
 [Download the color TTF](https://github.com/AurielSolaris/Dream-Emoji/releases/latest/download/DreamEmojis.ttf) · [Browse the SVGs](svg/) · [PNG exports](png/) · [Metadata](metadata.json)
 
 Dream Emojis is a custom subset of emoji designed for use across all personal projects by Auriel Solaris (Debaditya Malakar). Building the collection will take time. New designs will follow the needs of those projects, and the collection may never cover the full Unicode emoji set.
 
-Dream Emojis uses bold contours, flat colors and simple shapes that stay readable at small sizes. The collection currently has four base emojis and nine variants. Each of the thirteen designs has eight transparent PNGs, all embedded in one TrueType font.
+Dream Emojis uses bold contours, flat colors and simple shapes that stay readable at small sizes. The collection currently has six base emojis and sixteen variants. Each of the twenty-two designs has eight transparent PNGs, all embedded in one TrueType font.
+
+## New in [v0.1.1](https://github.com/AurielSolaris/Dream-Emoji/releases/tag/v0.1.1)
+
+| Nerd face | Shyama | Purple horns | Red horns |
+| --- | --- | --- | --- |
+| ![Nerd face](png/nerd-face/nerd-face-128.png) | ![Shyama nerd face](png/nerd-face--shyama/nerd-face--shyama-128.png) | ![Purple horns](png/smiling-face-with-horns/smiling-face-with-horns-128.png) | ![Red horns](png/smiling-face-with-horns--red/smiling-face-with-horns--red-128.png) |
+
+- 🤓 wears rectangular glasses and raises one index finger. Choose from seven colors, including Shyama blue.
+- 😈 comes in purple and red. Enable stylistic set `ss10` to switch to red.
 
 ## Use the font
 
@@ -22,11 +31,24 @@ Download `DreamEmojis.ttf` from [GitHub Releases](https://github.com/AurielSolar
 | Smile · Medium-dark | U+E013 | EE 80 93 | ss07 |
 | Smile · Dark | U+E014 | EE 80 94 | ss08 |
 | Smile · Shyama | U+E015 | EE 80 95 | ss09 |
+| 😈 Smiling face with horns | U+1F608 | F0 9F 98 88 | Default |
+| Smiling face with horns · Red | U+E020 | EE 80 A0 | ss10 |
+| 🤓 Nerd face | U+1F913 | F0 9F A4 93 | Default |
+| Nerd · Light | U+E030 | EE 80 B0 | ss04 |
+| Nerd · Medium-light | U+E031 | EE 80 B1 | ss05 |
+| Nerd · Medium | U+E032 | EE 80 B2 | ss06 |
+| Nerd · Medium-dark | U+E033 | EE 80 B3 | ss07 |
+| Nerd · Dark | U+E034 | EE 80 B4 | ss08 |
+| Nerd · Shyama | U+E035 | EE 80 B5 | ss09 |
 | Gear 30° | U+E001 | EE 80 81 | ss01 |
 | Gear 60° | U+E002 | EE 80 82 | ss02 |
 | Gear 90° | U+E003 | EE 80 83 | ss03 |
 
 The font accepts both ⚙ and ⚙️. U+FE0F requests emoji presentation. Apply one stylistic set to the standard gear to preserve its meaning when copied. For example, use `font-feature-settings: "ss02"` for 60°. The private-use characters select variants directly in Dream Emojis. Other fonts may assign them different meanings.
+
+### Nerd face
+
+The raised index finger is part of the 🤓 glyph. The face and hand share the same tone. Select `ss04` through `ss09` for the same palette as 🙂. Edit `svg/nerd-face.svg` and rebuild to regenerate all six variants.
 
 ### Smile palette
 
@@ -52,7 +74,7 @@ python compile_font.py
 
 ### Catalog and variants
 
-Use `metadata.json` as the input for font compilation and asset lookup. Manual edits are overwritten. Each design records the literal `text`, `unicode` code points, hexadecimal `utf8` bytes, `private_use` status, SVG path and a PNG path per size. For example, `emojis.gear.png["128"]` selects the default gear. Each base has a `variant_count` and a `variants` list. Global counts distinguish base emojis, variants, SVGs and PNGs.
+The build copies the release number from `VERSION` into the catalog and the font compiler reads it from there. Use `metadata.json` as the input for font compilation and asset lookup. Manual edits are overwritten. Each design records the literal `text`, `unicode` code points, hexadecimal `utf8` bytes, `private_use` status, SVG path and a PNG path per size. For example, `emojis.gear.png["128"]` selects the default gear. Each base has a `variant_count` and a `variants` list. Global counts distinguish base emojis, variants, SVGs and PNGs.
 
 Edit `svg/gear.svg` to update every rotation. The build regenerates `svg/gear-30.svg`, `svg/gear-60.svg` and `svg/gear-90.svg` and groups their exports under `png/gear/`. Other variants use the filename pattern `base--variant.svg`. Assign a distinct character and optional stylistic set in `characters.json`.
 
@@ -66,7 +88,7 @@ python -m pip install --no-binary=freetype-py freetype-py
 python verify_font.py
 ```
 
-The verifier checks UTF-8 mappings, HarfBuzz shaping, rotation selection and FreeType color rendering at every size.
+The verifier checks UTF-8 mappings, HarfBuzz shaping, variant selection and FreeType color rendering at every size.
 
 ## License
 

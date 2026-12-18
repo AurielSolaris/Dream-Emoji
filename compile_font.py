@@ -12,6 +12,11 @@ from fontTools.ttLib.tables.sbixStrike import Strike
 
 def compile_font(root):
     catalog = json.loads((root / "metadata.json").read_text(encoding="utf-8"))
+    version = catalog["version"]
+    if version != (root / "VERSION").read_text().strip():
+        raise ValueError("Run build.py to refresh metadata.json before compiling")
+    major, minor, patch = map(int, version.split("."))
+    revision = f"{major}.{minor}{patch:02d}"
     glyphs, cmap, selectors, features = {}, {}, [], {}
     for base, entry in catalog["emojis"].items():
         for item in [entry, *entry["variants"]]:
@@ -30,7 +35,7 @@ def compile_font(root):
                 features.setdefault(item["feature"], []).append(f"sub {base} by {name};")
 
     fb = FontBuilder(1024, isTTF=True)
-    fb.font["head"].fontRevision = 0.100
+    fb.font["head"].fontRevision = float(revision)
     order = [".notdef", "space", *glyphs]
     fb.setupGlyphOrder(order)
     fb.setupCharacterMap({32: "space", **cmap}, uvs=selectors or None)
@@ -39,7 +44,8 @@ def compile_font(root):
     fb.setupHorizontalHeader(ascent=896, descent=-128)
     fb.setupNameTable(dict(familyName="Dream Emojis", styleName="Regular",
                            fullName="Dream Emojis Regular", psName="DreamEmojis-Regular",
-                           uniqueFontIdentifier="0.100;DreamEmojis-Regular", version="Version 0.100 (0.1.0)",
+                           uniqueFontIdentifier=f"{revision};DreamEmojis-Regular",
+                           version=f"Version {revision} ({version})",
                            licenseDescription="Apache License, Version 2.0",
                            licenseInfoURL="https://www.apache.org/licenses/LICENSE-2.0"))
     fb.setupOS2(sTypoAscender=896, sTypoDescender=-128, usWinAscent=896, usWinDescent=128, fsType=0)

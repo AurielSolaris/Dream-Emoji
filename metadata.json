@@ -1,9 +1,10 @@
 {
+  "version": "0.1.1",
   "counts": {
-    "emoji": 4,
-    "svg": 13,
-    "png": 104,
-    "variants": 9
+    "emoji": 6,
+    "svg": 22,
+    "png": 176,
+    "variants": 16
   },
   "emojis": {
     "gear": {
@@ -104,6 +105,158 @@
       "utf8": "F0 9F 97 BF",
       "private_use": false,
       "variant_count": 0
+    },
+    "nerd-face": {
+      "variants": [
+        {
+          "id": "dark",
+          "svg": "svg/nerd-face--dark.svg",
+          "png": {
+            "32": "png/nerd-face--dark/nerd-face--dark-32.png",
+            "48": "png/nerd-face--dark/nerd-face--dark-48.png",
+            "64": "png/nerd-face--dark/nerd-face--dark-64.png",
+            "92": "png/nerd-face--dark/nerd-face--dark-92.png",
+            "128": "png/nerd-face--dark/nerd-face--dark-128.png",
+            "256": "png/nerd-face--dark/nerd-face--dark-256.png",
+            "512": "png/nerd-face--dark/nerd-face--dark-512.png",
+            "1024": "png/nerd-face--dark/nerd-face--dark-1024.png"
+          },
+          "text": "",
+          "feature": "ss08",
+          "tone": "dark",
+          "fill": "#58352c",
+          "ink": "#fff4df",
+          "unicode": "U+E034",
+          "utf8": "EE 80 B4",
+          "private_use": true
+        },
+        {
+          "id": "light",
+          "svg": "svg/nerd-face--light.svg",
+          "png": {
+            "32": "png/nerd-face--light/nerd-face--light-32.png",
+            "48": "png/nerd-face--light/nerd-face--light-48.png",
+            "64": "png/nerd-face--light/nerd-face--light-64.png",
+            "92": "png/nerd-face--light/nerd-face--light-92.png",
+            "128": "png/nerd-face--light/nerd-face--light-128.png",
+            "256": "png/nerd-face--light/nerd-face--light-256.png",
+            "512": "png/nerd-face--light/nerd-face--light-512.png",
+            "1024": "png/nerd-face--light/nerd-face--light-1024.png"
+          },
+          "text": "",
+          "feature": "ss04",
+          "tone": "light",
+          "fill": "#ffdfc4",
+          "ink": "#361f19",
+          "unicode": "U+E030",
+          "utf8": "EE 80 B0",
+          "private_use": true
+        },
+        {
+          "id": "medium-dark",
+          "svg": "svg/nerd-face--medium-dark.svg",
+          "png": {
+            "32": "png/nerd-face--medium-dark/nerd-face--medium-dark-32.png",
+            "48": "png/nerd-face--medium-dark/nerd-face--medium-dark-48.png",
+            "64": "png/nerd-face--medium-dark/nerd-face--medium-dark-64.png",
+            "92": "png/nerd-face--medium-dark/nerd-face--medium-dark-92.png",
+            "128": "png/nerd-face--medium-dark/nerd-face--medium-dark-128.png",
+            "256": "png/nerd-face--medium-dark/nerd-face--medium-dark-256.png",
+            "512": "png/nerd-face--medium-dark/nerd-face--medium-dark-512.png",
+            "1024": "png/nerd-face--medium-dark/nerd-face--medium-dark-1024.png"
+          },
+          "text": "",
+          "feature": "ss07",
+          "tone": "medium-dark",
+          "fill": "#985938",
+          "ink": "#361f19",
+          "unicode": "U+E033",
+          "utf8": "EE 80 B3",
+          "private_use": true
+        },
+        {
+          "id": "medium-light",
+          "svg": "svg/nerd-face--medium-light.svg",
+          "png": {
+            "32": "png/nerd-face--medium-light/nerd-face--medium-light-32.png",
+            "48": "png/nerd-face--medium-light/nerd-face--medium-light-48.png",
+            "64": "png/nerd-face--medium-light/nerd-face--medium-light-64.png",
+            "92": "png/nerd-face--medium-light/nerd-face--medium-light-92.png",
+            "128": "png/nerd-face--medium-light/nerd-face--medium-light-128.png",
+            "256": "png/nerd-face--medium-light/nerd-face--medium-light-256.png",
+            "512": "png/nerd-face--medium-light/nerd-face--medium-light-512.png",
+            "1024": "png/nerd-face--medium-light/nerd-face--medium-light-1024.png"
+          },
+          "text": "",
+          "feature": "ss05",
+          "tone": "medium-light",
+          "fill": "#efba88",
+          "ink": "#361f19",
+          "unicode": "U+E031",
+          "utf8": "EE 80 B1",
+          "private_use": true
+        },
+        {
+          "id": "medium",
+          "svg": "svg/nerd-face--medium.svg",
+          "png": {
+            "32": "png/nerd-face--medium/nerd-face--medium-32.png",
+            "48": "png/nerd-face--medium/nerd-face--medium-48.png",
+            "64": "png/nerd-face--medium/nerd-face--medium-64.png",
+            "92": "png/nerd-face--medium/nerd-face--medium-92.png",
+            "128": "png/nerd-face--medium/nerd-face--medium-128.png",
+            "256": "png/nerd-face--medium/nerd-face--medium-256.png",
+            "512": "png/nerd-face--medium/nerd-face--medium-512.png",
+            "1024": "png/nerd-face--medium/nerd-face--medium-1024.png"
+          },
+          "text": "",
+          "feature": "ss06",
+          "tone": "medium",
+          "fill": "#ce8955",
+          "ink": "#361f19",
+          "unicode": "U+E032",
+          "utf8": "EE 80 B2",
+          "private_use": true
+        },
+        {
+          "id": "shyama",
+          "svg": "svg/nerd-face--shyama.svg",
+          "png": {
+            "32": "png/nerd-face--shyama/nerd-face--shyama-32.png",
+            "48": "png/nerd-face--shyama/nerd-face--shyama-48.png",
+            "64": "png/nerd-face--shyama/nerd-face--shyama-64.png",
+            "92": "png/nerd-face--shyama/nerd-face--shyama-92.png",
+            "128": "png/nerd-face--shyama/nerd-face--shyama-128.png",
+            "256": "png/nerd-face--shyama/nerd-face--shyama-256.png",
+            "512": "png/nerd-face--shyama/nerd-face--shyama-512.png",
+            "1024": "png/nerd-face--shyama/nerd-face--shyama-1024.png"
+          },
+          "text": "",
+          "feature": "ss09",
+          "tone": "shyama",
+          "fill": "#193c91",
+          "ink": "#FFD54A",
+          "unicode": "U+E035",
+          "utf8": "EE 80 B5",
+          "private_use": true
+        }
+      ],
+      "svg": "svg/nerd-face.svg",
+      "png": {
+        "32": "png/nerd-face/nerd-face-32.png",
+        "48": "png/nerd-face/nerd-face-48.png",
+        "64": "png/nerd-face/nerd-face-64.png",
+        "92": "png/nerd-face/nerd-face-92.png",
+        "128": "png/nerd-face/nerd-face-128.png",
+        "256": "png/nerd-face/nerd-face-256.png",
+        "512": "png/nerd-face/nerd-face-512.png",
+        "1024": "png/nerd-face/nerd-face-1024.png"
+      },
+      "text": "🤓",
+      "unicode": "U+1F913",
+      "utf8": "F0 9F A4 93",
+      "private_use": false,
+      "variant_count": 6
     },
     "skull": {
       "variants": [],
@@ -275,6 +428,45 @@
       "utf8": "F0 9F 99 82",
       "private_use": false,
       "variant_count": 6
+    },
+    "smiling-face-with-horns": {
+      "variants": [
+        {
+          "id": "red",
+          "svg": "svg/smiling-face-with-horns--red.svg",
+          "png": {
+            "32": "png/smiling-face-with-horns--red/smiling-face-with-horns--red-32.png",
+            "48": "png/smiling-face-with-horns--red/smiling-face-with-horns--red-48.png",
+            "64": "png/smiling-face-with-horns--red/smiling-face-with-horns--red-64.png",
+            "92": "png/smiling-face-with-horns--red/smiling-face-with-horns--red-92.png",
+            "128": "png/smiling-face-with-horns--red/smiling-face-with-horns--red-128.png",
+            "256": "png/smiling-face-with-horns--red/smiling-face-with-horns--red-256.png",
+            "512": "png/smiling-face-with-horns--red/smiling-face-with-horns--red-512.png",
+            "1024": "png/smiling-face-with-horns--red/smiling-face-with-horns--red-1024.png"
+          },
+          "text": "",
+          "feature": "ss10",
+          "unicode": "U+E020",
+          "utf8": "EE 80 A0",
+          "private_use": true
+        }
+      ],
+      "svg": "svg/smiling-face-with-horns.svg",
+      "png": {
+        "32": "png/smiling-face-with-horns/smiling-face-with-horns-32.png",
+        "48": "png/smiling-face-with-horns/smiling-face-with-horns-48.png",
+        "64": "png/smiling-face-with-horns/smiling-face-with-horns-64.png",
+        "92": "png/smiling-face-with-horns/smiling-face-with-horns-92.png",
+        "128": "png/smiling-face-with-horns/smiling-face-with-horns-128.png",
+        "256": "png/smiling-face-with-horns/smiling-face-with-horns-256.png",
+        "512": "png/smiling-face-with-horns/smiling-face-with-horns-512.png",
+        "1024": "png/smiling-face-with-horns/smiling-face-with-horns-1024.png"
+      },
+      "text": "😈",
+      "unicode": "U+1F608",
+      "utf8": "F0 9F 98 88",
+      "private_use": false,
+      "variant_count": 1
     }
   }
 }

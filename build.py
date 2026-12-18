@@ -22,6 +22,17 @@ def build(root, clean=False):
                 svg = svg.replace('<g fill="#12141b">', f'<g fill="{style["ink"]}">')
                 svg = svg.replace("face</title>", f'face ({style["tone"]})</title>')
                 smile.with_name(stem + ".svg").write_text(svg)
+    nerd = root / "svg/nerd-face.svg"
+    if nerd.exists():
+        template = nerd.read_text()
+        for stem, style in characters.items():
+            if stem.startswith(nerd.stem + "--") and "tone" in style:
+                svg = template.replace("#ffcb32", style["fill"]).replace("#ffca3d", style["fill"])
+                svg = svg.replace("#693109", style["ink"])
+                if style["tone"] == "shyama":
+                    svg = svg.replace("#713000", "#060d43")
+                svg = svg.replace("Nerd face</title>", f'Nerd face ({style["tone"]})</title>')
+                nerd.with_name(stem + ".svg").write_text(svg)
     gear = root / "svg/gear.svg"
     if gear.exists():
         original = gear.read_text()
@@ -76,7 +87,7 @@ def build(root, clean=False):
     counts = {"emoji": len(entries), "svg": len(sources),
               "png": len(expected),
               "variants": sum(e["variant_count"] for e in entries.values())}
-    catalog = {"counts": counts, "emojis": entries}
+    catalog = {"version": (root / "VERSION").read_text().strip(), "counts": counts, "emojis": entries}
     (root / "metadata.json").write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     return counts
 

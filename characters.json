@@ -64,5 +64,57 @@
     "tone": "shyama",
     "fill": "#193c91",
     "ink": "#FFD54A"
+  },
+  "smiling-face-with-horns": {
+    "text": "\ud83d\ude08"
+  },
+  "smiling-face-with-horns--red": {
+    "text": "\ue020",
+    "feature": "ss10"
+  },
+  "nerd-face": {
+    "text": "\ud83e\udd13"
+  },
+  "nerd-face--light": {
+    "text": "\ue030",
+    "feature": "ss04",
+    "tone": "light",
+    "fill": "#ffdfc4",
+    "ink": "#361f19"
+  },
+  "nerd-face--medium-light": {
+    "text": "\ue031",
+    "feature": "ss05",
+    "tone": "medium-light",
+    "fill": "#efba88",
+    "ink": "#361f19"
+  },
+  "nerd-face--medium": {
+    "text": "\ue032",
+    "feature": "ss06",
+    "tone": "medium",
+    "fill": "#ce8955",
+    "ink": "#361f19"
+  },
+  "nerd-face--medium-dark": {
+    "text": "\ue033",
+    "feature": "ss07",
+    "tone": "medium-dark",
+    "fill": "#985938",
+    "ink": "#361f19"
+  },
+  "nerd-face--dark": {
+    "text": "\ue034",
+    "feature": "ss08",
+    "tone": "dark",
+    "fill": "#58352c",
+    "ink": "#fff4df"
+  },
+  "nerd-face--shyama": {
+    "text": "\ue035",
+    "feature": "ss09",
+    "tone": "shyama",
+    "fill": "#193c91",
+    "ink": "#FFD54A"
   }
 }
