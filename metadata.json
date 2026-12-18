@@ -1,9 +1,9 @@
 {
   "counts": {
-    "emoji": 3,
-    "svg": 6,
-    "png": 48,
-    "variants": 3
+    "emoji": 4,
+    "svg": 13,
+    "png": 104,
+    "variants": 9
   },
   "emojis": {
     "gear": {
@@ -123,6 +123,158 @@
       "utf8": "F0 9F 92 80",
       "private_use": false,
       "variant_count": 0
+    },
+    "slightly-smiling-face": {
+      "variants": [
+        {
+          "id": "dark",
+          "svg": "svg/slightly-smiling-face--dark.svg",
+          "png": {
+            "32": "png/slightly-smiling-face--dark/slightly-smiling-face--dark-32.png",
+            "48": "png/slightly-smiling-face--dark/slightly-smiling-face--dark-48.png",
+            "64": "png/slightly-smiling-face--dark/slightly-smiling-face--dark-64.png",
+            "92": "png/slightly-smiling-face--dark/slightly-smiling-face--dark-92.png",
+            "128": "png/slightly-smiling-face--dark/slightly-smiling-face--dark-128.png",
+            "256": "png/slightly-smiling-face--dark/slightly-smiling-face--dark-256.png",
+            "512": "png/slightly-smiling-face--dark/slightly-smiling-face--dark-512.png",
+            "1024": "png/slightly-smiling-face--dark/slightly-smiling-face--dark-1024.png"
+          },
+          "text": "",
+          "feature": "ss08",
+          "tone": "dark",
+          "fill": "#58352c",
+          "ink": "#fff4df",
+          "unicode": "U+E014",
+          "utf8": "EE 80 94",
+          "private_use": true
+        },
+        {
+          "id": "light",
+          "svg": "svg/slightly-smiling-face--light.svg",
+          "png": {
+            "32": "png/slightly-smiling-face--light/slightly-smiling-face--light-32.png",
+            "48": "png/slightly-smiling-face--light/slightly-smiling-face--light-48.png",
+            "64": "png/slightly-smiling-face--light/slightly-smiling-face--light-64.png",
+            "92": "png/slightly-smiling-face--light/slightly-smiling-face--light-92.png",
+            "128": "png/slightly-smiling-face--light/slightly-smiling-face--light-128.png",
+            "256": "png/slightly-smiling-face--light/slightly-smiling-face--light-256.png",
+            "512": "png/slightly-smiling-face--light/slightly-smiling-face--light-512.png",
+            "1024": "png/slightly-smiling-face--light/slightly-smiling-face--light-1024.png"
+          },
+          "text": "",
+          "feature": "ss04",
+          "tone": "light",
+          "fill": "#ffdfc4",
+          "ink": "#12141b",
+          "unicode": "U+E010",
+          "utf8": "EE 80 90",
+          "private_use": true
+        },
+        {
+          "id": "medium-dark",
+          "svg": "svg/slightly-smiling-face--medium-dark.svg",
+          "png": {
+            "32": "png/slightly-smiling-face--medium-dark/slightly-smiling-face--medium-dark-32.png",
+            "48": "png/slightly-smiling-face--medium-dark/slightly-smiling-face--medium-dark-48.png",
+            "64": "png/slightly-smiling-face--medium-dark/slightly-smiling-face--medium-dark-64.png",
+            "92": "png/slightly-smiling-face--medium-dark/slightly-smiling-face--medium-dark-92.png",
+            "128": "png/slightly-smiling-face--medium-dark/slightly-smiling-face--medium-dark-128.png",
+            "256": "png/slightly-smiling-face--medium-dark/slightly-smiling-face--medium-dark-256.png",
+            "512": "png/slightly-smiling-face--medium-dark/slightly-smiling-face--medium-dark-512.png",
+            "1024": "png/slightly-smiling-face--medium-dark/slightly-smiling-face--medium-dark-1024.png"
+          },
+          "text": "",
+          "feature": "ss07",
+          "tone": "medium-dark",
+          "fill": "#985938",
+          "ink": "#12141b",
+          "unicode": "U+E013",
+          "utf8": "EE 80 93",
+          "private_use": true
+        },
+        {
+          "id": "medium-light",
+          "svg": "svg/slightly-smiling-face--medium-light.svg",
+          "png": {
+            "32": "png/slightly-smiling-face--medium-light/slightly-smiling-face--medium-light-32.png",
+            "48": "png/slightly-smiling-face--medium-light/slightly-smiling-face--medium-light-48.png",
+            "64": "png/slightly-smiling-face--medium-light/slightly-smiling-face--medium-light-64.png",
+            "92": "png/slightly-smiling-face--medium-light/slightly-smiling-face--medium-light-92.png",
+            "128": "png/slightly-smiling-face--medium-light/slightly-smiling-face--medium-light-128.png",
+            "256": "png/slightly-smiling-face--medium-light/slightly-smiling-face--medium-light-256.png",
+            "512": "png/slightly-smiling-face--medium-light/slightly-smiling-face--medium-light-512.png",
+            "1024": "png/slightly-smiling-face--medium-light/slightly-smiling-face--medium-light-1024.png"
+          },
+          "text": "",
+          "feature": "ss05",
+          "tone": "medium-light",
+          "fill": "#efba88",
+          "ink": "#12141b",
+          "unicode": "U+E011",
+          "utf8": "EE 80 91",
+          "private_use": true
+        },
+        {
+          "id": "medium",
+          "svg": "svg/slightly-smiling-face--medium.svg",
+          "png": {
+            "32": "png/slightly-smiling-face--medium/slightly-smiling-face--medium-32.png",
+            "48": "png/slightly-smiling-face--medium/slightly-smiling-face--medium-48.png",
+            "64": "png/slightly-smiling-face--medium/slightly-smiling-face--medium-64.png",
+            "92": "png/slightly-smiling-face--medium/slightly-smiling-face--medium-92.png",
+            "128": "png/slightly-smiling-face--medium/slightly-smiling-face--medium-128.png",
+            "256": "png/slightly-smiling-face--medium/slightly-smiling-face--medium-256.png",
+            "512": "png/slightly-smiling-face--medium/slightly-smiling-face--medium-512.png",
+            "1024": "png/slightly-smiling-face--medium/slightly-smiling-face--medium-1024.png"
+          },
+          "text": "",
+          "feature": "ss06",
+          "tone": "medium",
+          "fill": "#ce8955",
+          "ink": "#12141b",
+          "unicode": "U+E012",
+          "utf8": "EE 80 92",
+          "private_use": true
+        },
+        {
+          "id": "shyama",
+          "svg": "svg/slightly-smiling-face--shyama.svg",
+          "png": {
+            "32": "png/slightly-smiling-face--shyama/slightly-smiling-face--shyama-32.png",
+            "48": "png/slightly-smiling-face--shyama/slightly-smiling-face--shyama-48.png",
+            "64": "png/slightly-smiling-face--shyama/slightly-smiling-face--shyama-64.png",
+            "92": "png/slightly-smiling-face--shyama/slightly-smiling-face--shyama-92.png",
+            "128": "png/slightly-smiling-face--shyama/slightly-smiling-face--shyama-128.png",
+            "256": "png/slightly-smiling-face--shyama/slightly-smiling-face--shyama-256.png",
+            "512": "png/slightly-smiling-face--shyama/slightly-smiling-face--shyama-512.png",
+            "1024": "png/slightly-smiling-face--shyama/slightly-smiling-face--shyama-1024.png"
+          },
+          "text": "",
+          "feature": "ss09",
+          "tone": "shyama",
+          "fill": "#193c91",
+          "ink": "#FFD54A",
+          "unicode": "U+E015",
+          "utf8": "EE 80 95",
+          "private_use": true
+        }
+      ],
+      "svg": "svg/slightly-smiling-face.svg",
+      "png": {
+        "32": "png/slightly-smiling-face/slightly-smiling-face-32.png",
+        "48": "png/slightly-smiling-face/slightly-smiling-face-48.png",
+        "64": "png/slightly-smiling-face/slightly-smiling-face-64.png",
+        "92": "png/slightly-smiling-face/slightly-smiling-face-92.png",
+        "128": "png/slightly-smiling-face/slightly-smiling-face-128.png",
+        "256": "png/slightly-smiling-face/slightly-smiling-face-256.png",
+        "512": "png/slightly-smiling-face/slightly-smiling-face-512.png",
+        "1024": "png/slightly-smiling-face/slightly-smiling-face-1024.png"
+      },
+      "text": "🙂",
+      "unicode": "U+1F642",
+      "utf8": "F0 9F 99 82",
+      "private_use": false,
+      "variant_count": 6
     }
   }
 }

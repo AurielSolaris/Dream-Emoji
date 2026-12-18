@@ -13,6 +13,15 @@ ROTATIONS = {f"gear-{angle}": angle for angle in (30, 60, 90)}
 
 def build(root, clean=False):
     characters = json.loads((root / "characters.json").read_text(encoding="utf-8"))
+    smile = root / "svg/slightly-smiling-face.svg"
+    if smile.exists():
+        template = smile.read_text()
+        for stem, style in characters.items():
+            if stem.startswith(smile.stem + "--") and "tone" in style:
+                svg = template.replace("#ffca3d", style["fill"])
+                svg = svg.replace('<g fill="#12141b">', f'<g fill="{style["ink"]}">')
+                svg = svg.replace("face</title>", f'face ({style["tone"]})</title>')
+                smile.with_name(stem + ".svg").write_text(svg)
     gear = root / "svg/gear.svg"
     if gear.exists():
         original = gear.read_text()

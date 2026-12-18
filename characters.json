@@ -1,8 +1,68 @@
 {
-  "gear": {"text": "⚙️"},
-  "gear-30": {"text": "\ue001", "feature": "ss01"},
-  "gear-60": {"text": "\ue002", "feature": "ss02"},
-  "gear-90": {"text": "\ue003", "feature": "ss03"},
-  "moai": {"text": "🗿"},
-  "skull": {"text": "💀"}
+  "gear": {
+    "text": "\u2699\ufe0f"
+  },
+  "gear-30": {
+    "text": "\ue001",
+    "feature": "ss01"
+  },
+  "gear-60": {
+    "text": "\ue002",
+    "feature": "ss02"
+  },
+  "gear-90": {
+    "text": "\ue003",
+    "feature": "ss03"
+  },
+  "moai": {
+    "text": "\ud83d\uddff"
+  },
+  "skull": {
+    "text": "\ud83d\udc80"
+  },
+  "slightly-smiling-face": {
+    "text": "\ud83d\ude42"
+  },
+  "slightly-smiling-face--light": {
+    "text": "\ue010",
+    "feature": "ss04",
+    "tone": "light",
+    "fill": "#ffdfc4",
+    "ink": "#12141b"
+  },
+  "slightly-smiling-face--medium-light": {
+    "text": "\ue011",
+    "feature": "ss05",
+    "tone": "medium-light",
+    "fill": "#efba88",
+    "ink": "#12141b"
+  },
+  "slightly-smiling-face--medium": {
+    "text": "\ue012",
+    "feature": "ss06",
+    "tone": "medium",
+    "fill": "#ce8955",
+    "ink": "#12141b"
+  },
+  "slightly-smiling-face--medium-dark": {
+    "text": "\ue013",
+    "feature": "ss07",
+    "tone": "medium-dark",
+    "fill": "#985938",
+    "ink": "#12141b"
+  },
+  "slightly-smiling-face--dark": {
+    "text": "\ue014",
+    "feature": "ss08",
+    "tone": "dark",
+    "fill": "#58352c",
+    "ink": "#fff4df"
+  },
+  "slightly-smiling-face--shyama": {
+    "text": "\ue015",
+    "feature": "ss09",
+    "tone": "shyama",
+    "fill": "#193c91",
+    "ink": "#FFD54A"
+  }
 }

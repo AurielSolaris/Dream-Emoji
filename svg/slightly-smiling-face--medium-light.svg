@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Slightly smiling face (medium-light)</title>
+  <circle cx="128" cy="128" r="116" fill="#efba88" stroke="#12141b" stroke-width="14"/>
+  <g fill="#12141b">
+    <ellipse cx="93" cy="104" rx="12" ry="19"/>
+    <ellipse cx="163" cy="104" rx="12" ry="19"/>
+    <path d="M78 163 C76 159 80 156 84 159 C109 177 147 177 172 159 C176 156 180 159 178 163 C158 193 98 193 78 163Z"/>
+  </g>
+</svg>

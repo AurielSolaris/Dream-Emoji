@@ -1,25 +1,38 @@
 # Dream Emojis
 
-[Download the color TTF](https://github.com/AurielSolaris/Dream-Emoji/raw/refs/heads/main/fonts/DreamEmojis.ttf) · [Browse the SVGs](svg/) · [PNG exports](png/) · [Metadata](metadata.json)
+[Download the color TTF](https://github.com/AurielSolaris/Dream-Emoji/releases/latest/download/DreamEmojis.ttf) · [Browse the SVGs](svg/) · [PNG exports](png/) · [Metadata](metadata.json)
 
 Dream Emojis is a custom subset of emoji designed for use across all personal projects by Auriel Solaris (Debaditya Malakar). Building the collection will take time. New designs will follow the needs of those projects, and the collection may never cover the full Unicode emoji set.
 
-Dream Emojis uses bold contours, flat colors and simple shapes that stay readable at small sizes. The collection currently has three base emojis and three gear rotations. Each of the six designs has eight transparent PNGs, all embedded in one TrueType font.
+Dream Emojis uses bold contours, flat colors and simple shapes that stay readable at small sizes. The collection currently has four base emojis and nine variants. Each of the thirteen designs has eight transparent PNGs, all embedded in one TrueType font.
 
 ## Use the font
 
-Install `fonts/DreamEmojis.ttf` and choose **Dream Emojis** in an application with OpenType `sbix` color bitmap support. The font contains PNG strikes at 32, 48, 64, 92, 128, 256, 512 and 1024 pixels per em. Applications without compatible color rendering may display blank glyphs. Use the SVGs or PNGs there.
+Download `DreamEmojis.ttf` from [GitHub Releases](https://github.com/AurielSolaris/Dream-Emoji/releases/latest). Install the downloaded font and choose **Dream Emojis** in an application with OpenType `sbix` color bitmap support. The font contains PNG strikes at 32, 48, 64, 92, 128, 256, 512 and 1024 pixels per em. Applications without compatible color rendering may display blank glyphs. Use the SVGs or PNGs there.
 
 | Design | Unicode | UTF-8 bytes in hex | Stylistic set |
 | --- | --- | --- | --- |
 | ⚙️ Gear | U+2699 U+FE0F | E2 9A 99 EF B8 8F | Default |
 | 💀 Skull | U+1F480 | F0 9F 92 80 | Default |
 | 🗿 Moai | U+1F5FF | F0 9F 97 BF | Default |
+| 🙂 Slightly smiling face | U+1F642 | F0 9F 99 82 | Default |
+| Smile · Light | U+E010 | EE 80 90 | ss04 |
+| Smile · Medium-light | U+E011 | EE 80 91 | ss05 |
+| Smile · Medium | U+E012 | EE 80 92 | ss06 |
+| Smile · Medium-dark | U+E013 | EE 80 93 | ss07 |
+| Smile · Dark | U+E014 | EE 80 94 | ss08 |
+| Smile · Shyama | U+E015 | EE 80 95 | ss09 |
 | Gear 30° | U+E001 | EE 80 81 | ss01 |
 | Gear 60° | U+E002 | EE 80 82 | ss02 |
 | Gear 90° | U+E003 | EE 80 83 | ss03 |
 
-The font accepts both ⚙ and ⚙️. U+FE0F requests emoji presentation. Apply one stylistic set to the standard gear to preserve its meaning when copied. For example, use `font-feature-settings: "ss02"` for 60°. The private-use characters select rotations directly in Dream Emojis. Other fonts may assign them different meanings.
+The font accepts both ⚙ and ⚙️. U+FE0F requests emoji presentation. Apply one stylistic set to the standard gear to preserve its meaning when copied. For example, use `font-feature-settings: "ss02"` for 60°. The private-use characters select variants directly in Dream Emojis. Other fonts may assign them different meanings.
+
+### Smile palette
+
+The default 🙂 uses yellow. Select one of `ss04` through `ss09` on 🙂 to keep the underlying text intact. These six color choices are specific to Dream Emojis. Shyama is a deep blue inspired by depictions of Krishna. Shyama uses golden yellow (`#FFD54A`) for the eyes and mouth. The dark design uses ivory.
+
+Edit `svg/slightly-smiling-face.svg` for the shared geometry and `characters.json` for each variant’s fill and ink. The build regenerates the six variant SVGs.
 
 ## Build from source
 
@@ -35,7 +48,7 @@ python compile_font.py
 
 1. Edit the square artwork in `svg/`. Register each filename stem in [characters.json](characters.json). The compiler currently accepts a single code point with an optional U+FE0F. Multi-character sequences such as ZWJ families require additional shaping rules.
 2. `build.py` renders each size directly from SVG and regenerates [metadata.json](metadata.json). For example, `svg/skull.svg` produces `png/skull/skull-32.png` through `png/skull/skull-1024.png`. Run `python build.py --clean` to remove PNGs under `png/` that no longer belong to the current build. Keep other artwork outside that directory.
-3. `compile_font.py` reads **metadata.json** and the PNGs it references. It writes the TTF, reopens it and checks every embedded PNG against its source bytes.
+3. `compile_font.py` reads **metadata.json** and the PNGs it references. It writes `fonts/DreamEmojis.ttf` locally, reopens it and checks every embedded PNG against its source bytes.
 
 ### Catalog and variants
 
@@ -58,3 +71,5 @@ The verifier checks UTF-8 mappings, HarfBuzz shaping, rotation selection and Fre
 ## License
 
 Original Dream Emojis artwork and the compiled font use the [Apache License 2.0](LICENSE). Apple, Windows 10 and Huawei HarmonyOS are design references. Third-party materials in `.ref/` are excluded from the font, project license and version control.
+
+Compiled TTF files are published as GitHub Release assets and excluded from Git. Each release tag identifies the source used to build its font.
