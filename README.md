@@ -1,4 +1,4 @@
-# Dream Emojis
+# Dream Emojis v0.1.0
 
 [Download the color TTF](https://github.com/AurielSolaris/Dream-Emoji/releases/latest/download/DreamEmojis.ttf) · [Browse the SVGs](svg/) · [PNG exports](png/) · [Metadata](metadata.json)
 
