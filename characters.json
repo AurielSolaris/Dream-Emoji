@@ -1,0 +1,8 @@
+{
+  "gear": {"text": "⚙️"},
+  "gear-30": {"text": "\ue001", "feature": "ss01"},
+  "gear-60": {"text": "\ue002", "feature": "ss02"},
+  "gear-90": {"text": "\ue003", "feature": "ss03"},
+  "moai": {"text": "🗿"},
+  "skull": {"text": "💀"}
+}

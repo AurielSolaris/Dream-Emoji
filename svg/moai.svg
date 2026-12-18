@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Moai</title>
+  <defs>
+    <path id="stone" d="M89 16 Q95 9 124 9 Q166 9 181 18 Q188 22 191 46 L211 160 Q218 208 208 229 Q200 247 153 247 L77 242 Q56 240 53 222 L46 187 L55 164 L40 160 Q32 158 37 148 L55 129 L79 66 L68 60 Q62 56 67 46Z"/>
+    <clipPath id="edge"><use href="#stone"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <use href="#stone" fill="#999990"/>
+    <!-- Side plane and base -->
+    <path fill="#696b68" d="M158 7 L227 13 V256 H41 L49 222 Q103 236 140 218 L160 170 L149 78Z"/>
+    <path fill="#45474a" d="M42 215 Q106 240 165 214 L196 181 L224 167 V257 H46Z"/>
+    <!-- Recess below the brow -->
+    <path fill="#545653" d="M60 52 L151 61 L112 106 L49 145Z"/>
+    <path fill="#26282a" d="M62 55 L151 61 L100 83 L62 91Z"/>
+    <!-- Forehead -->
+    <path fill="#c6c5b7" d="M52 52 L89 4 H162 L132 28 L112 53Z"/>
+    <path fill="#adaea2" d="M57 51 L113 47 L151 61 L110 63 L61 60Z"/>
+    <!-- Mouth and projecting lower lip -->
+    <path fill="#303133" d="M43 150 L116 163 Q101 183 50 190Z"/>
+    <path fill="#c6c5b7" d="M45 186 L64 178 L111 177 L87 189 L45 191Z"/>
+    <path fill="#61625f" d="M44 191 L87 189 L111 177 L92 201 L88 228 L51 224Z"/>
+    <!-- Nose -->
+    <path fill="#b6b6aa" d="M36 147 L55 129 L95 87 L106 85 L91 147 L116 163Z"/>
+    <path fill="#d4d3c5" d="M34 148 L56 129 L96 87 L72 135 L91 147Z"/>
+    <path fill="#494b4b" d="M32 146 L91 147 L116 163 L83 173 L33 162Z"/>
+    <!-- Ear -->
+    <path fill="#7f817c" d="M163 86 L183 69 L199 161 L166 158Z"/>
+    <path fill="#45474a" d="M166 158 L199 161 L178 182Z"/>
+  </g>
+  <use href="#stone" fill="none" stroke="#12141b" stroke-width="10" stroke-linejoin="round"/>
+</svg>

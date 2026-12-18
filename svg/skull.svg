@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Skull</title>
+  <defs>
+    <rect id="socket" x="56" y="96" width="48" height="56" rx="24"/>
+    <path id="jaw" d="M78 180 L83 222 Q86 246 111 246 H145 Q170 246 173 222 L178 180Z"/>
+  </defs>
+  <g stroke="#12141b" stroke-width="11" stroke-linejoin="round">
+    <use href="#jaw" fill="#fff" stroke="none"/>
+    <path fill="none" stroke-width="5" stroke="#717581" d="M82 220 H174 M101 194 V244 M119 194 V246 M137 194 V246 M155 194 V244"/>
+    <use href="#jaw" fill="none"/>
+    <path fill="#f2f2f2" d="M128 18 C64 18 25 52 25 95 C25 121 39 138 39 160 Q39 177 59 181 L74 184 Q81 185 83 190 Q85 194 94 194 H162 Q171 194 173 190 Q175 185 182 184 L197 181 Q217 177 217 160 C217 138 231 121 231 95 C231 52 192 18 128 18Z"/>
+  </g>
+  <g fill="#12141b">
+    <use href="#socket"/>
+    <use href="#socket" transform="translate(256 0) scale(-1 1)"/>
+    <path d="M113 163 Q128 143 143 163 C151 175 140 181 132 176 Q128 173 124 176 C116 181 105 175 113 163Z"/>
+  </g>
+</svg>

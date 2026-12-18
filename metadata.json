@@ -1,0 +1,128 @@
+{
+  "counts": {
+    "emoji": 3,
+    "svg": 6,
+    "png": 48,
+    "variants": 3
+  },
+  "emojis": {
+    "gear": {
+      "variants": [
+        {
+          "id": "30",
+          "svg": "svg/gear-30.svg",
+          "png": {
+            "32": "png/gear/gear-30-32.png",
+            "48": "png/gear/gear-30-48.png",
+            "64": "png/gear/gear-30-64.png",
+            "92": "png/gear/gear-30-92.png",
+            "128": "png/gear/gear-30-128.png",
+            "256": "png/gear/gear-30-256.png",
+            "512": "png/gear/gear-30-512.png",
+            "1024": "png/gear/gear-30-1024.png"
+          },
+          "text": "",
+          "feature": "ss01",
+          "unicode": "U+E001",
+          "utf8": "EE 80 81",
+          "private_use": true,
+          "rotation_degrees": 30
+        },
+        {
+          "id": "60",
+          "svg": "svg/gear-60.svg",
+          "png": {
+            "32": "png/gear/gear-60-32.png",
+            "48": "png/gear/gear-60-48.png",
+            "64": "png/gear/gear-60-64.png",
+            "92": "png/gear/gear-60-92.png",
+            "128": "png/gear/gear-60-128.png",
+            "256": "png/gear/gear-60-256.png",
+            "512": "png/gear/gear-60-512.png",
+            "1024": "png/gear/gear-60-1024.png"
+          },
+          "text": "",
+          "feature": "ss02",
+          "unicode": "U+E002",
+          "utf8": "EE 80 82",
+          "private_use": true,
+          "rotation_degrees": 60
+        },
+        {
+          "id": "90",
+          "svg": "svg/gear-90.svg",
+          "png": {
+            "32": "png/gear/gear-90-32.png",
+            "48": "png/gear/gear-90-48.png",
+            "64": "png/gear/gear-90-64.png",
+            "92": "png/gear/gear-90-92.png",
+            "128": "png/gear/gear-90-128.png",
+            "256": "png/gear/gear-90-256.png",
+            "512": "png/gear/gear-90-512.png",
+            "1024": "png/gear/gear-90-1024.png"
+          },
+          "text": "",
+          "feature": "ss03",
+          "unicode": "U+E003",
+          "utf8": "EE 80 83",
+          "private_use": true,
+          "rotation_degrees": 90
+        }
+      ],
+      "svg": "svg/gear.svg",
+      "png": {
+        "32": "png/gear/gear-32.png",
+        "48": "png/gear/gear-48.png",
+        "64": "png/gear/gear-64.png",
+        "92": "png/gear/gear-92.png",
+        "128": "png/gear/gear-128.png",
+        "256": "png/gear/gear-256.png",
+        "512": "png/gear/gear-512.png",
+        "1024": "png/gear/gear-1024.png"
+      },
+      "text": "⚙️",
+      "unicode": "U+2699 U+FE0F",
+      "utf8": "E2 9A 99 EF B8 8F",
+      "private_use": false,
+      "variant_count": 3
+    },
+    "moai": {
+      "variants": [],
+      "svg": "svg/moai.svg",
+      "png": {
+        "32": "png/moai/moai-32.png",
+        "48": "png/moai/moai-48.png",
+        "64": "png/moai/moai-64.png",
+        "92": "png/moai/moai-92.png",
+        "128": "png/moai/moai-128.png",
+        "256": "png/moai/moai-256.png",
+        "512": "png/moai/moai-512.png",
+        "1024": "png/moai/moai-1024.png"
+      },
+      "text": "🗿",
+      "unicode": "U+1F5FF",
+      "utf8": "F0 9F 97 BF",
+      "private_use": false,
+      "variant_count": 0
+    },
+    "skull": {
+      "variants": [],
+      "svg": "svg/skull.svg",
+      "png": {
+        "32": "png/skull/skull-32.png",
+        "48": "png/skull/skull-48.png",
+        "64": "png/skull/skull-64.png",
+        "92": "png/skull/skull-92.png",
+        "128": "png/skull/skull-128.png",
+        "256": "png/skull/skull-256.png",
+        "512": "png/skull/skull-512.png",
+        "1024": "png/skull/skull-1024.png"
+      },
+      "text": "💀",
+      "unicode": "U+1F480",
+      "utf8": "F0 9F 92 80",
+      "private_use": false,
+      "variant_count": 0
+    }
+  }
+}
