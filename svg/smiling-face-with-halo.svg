@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128">
+  <title>Six-winged smiling face with halo</title>
+  <defs>
+    <radialGradient id="face" cx="38%" cy="27%" r="76%">
+      <stop stop-color="#fff2a5"/>
+      <stop offset=".42" stop-color="#ffdc61"/>
+      <stop offset=".74" stop-color="#ffb838"/>
+      <stop offset=".94" stop-color="#e7861d"/>
+      <stop offset="1" stop-color="#c26819"/>
+    </radialGradient>
+    <radialGradient id="bloom">
+      <stop stop-color="#ff863d" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#ff863d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="feathers" x1="5" y1="0" x2="49" y2="8" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fffbed"/>
+      <stop offset=".3" stop-color="#f8f3e8"/>
+      <stop offset=".68" stop-color="#e3e2df"/>
+      <stop offset="1" stop-color="#a0a7b1"/>
+    </linearGradient>
+    <linearGradient id="feather-light" x1="0" y1="0" x2="1" y2=".75">
+      <stop stop-color="#fffdf3"/>
+      <stop offset=".47" stop-color="#fff9e9"/>
+      <stop offset="1" stop-color="#d2d4d6"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2=".2" y2="1">
+      <stop stop-color="#fff4aa"/>
+      <stop offset=".24" stop-color="#ffda67"/>
+      <stop offset=".59" stop-color="#ffe880"/>
+      <stop offset=".83" stop-color="#ed9f28"/>
+      <stop offset="1" stop-color="#f5be48"/>
+    </linearGradient>
+    <linearGradient id="eyes" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#368ade"/>
+      <stop offset="1" stop-color="#204e9e"/>
+    </linearGradient>
+
+    <g id="left-wings" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="translate(0 8)">
+        <path d="M46 85 C33 82 21 89 12 106 C10 110 11 115 15 114
+          C19 113 24 106 27 103 C23 111 24 115 28 114 C33 113 36 107 39 100
+          C38 106 40 109 43 107 C47 105 51 93 46 85Z"
+          fill="url(#feathers)" stroke="#b3b6bd" stroke-width="1.35"/>
+        <path d="M44 87 C33 86 23 96 15 109 C18 102 25 96 30 92
+          C27 98 24 103 25 105 C29 100 34 95 37 93
+          C36 98 35 103 37 104 C40 99 43 93 44 87Z" fill="url(#feather-light)"/>
+        <path d="M35 94 Q30 98 27 103 M41 94 Q39 97 39 100" fill="none" stroke="#aeb3bc" stroke-width="1" opacity=".66"/>
+      </g>
+      <g transform="translate(0 -1)">
+        <path d="M38 66 C25 58 13 57 5 61 C1 63 3 68 8 70 L19 73
+          C12 71 7 72 8 76 C9 80 16 81 24 82 C20 82 17 84 19 87
+          C22 90 34 92 42 86 C50 79 48 72 38 66Z"
+          fill="url(#feathers)" stroke="#b3b6bd" stroke-width="1.35"/>
+        <path d="M42 75 C32 68 18 62 7 64 C13 65 21 68 27 72
+          C21 71 13 72 11 75 C16 75 24 78 29 80 C24 80 22 83 23 85
+          C31 85 38 83 42 75Z" fill="url(#feather-light)"/>
+        <path d="M19 73 Q24 73 30 77 M24 82 Q29 82 33 83" fill="none" stroke="#aeb3bc" stroke-width="1" opacity=".62"/>
+      </g>
+      <g transform="translate(0 -13)">
+        <path d="M43 58 C38 46 29 39 22 32 C18 28 16 22 13 23
+          C7 24 9 36 12 43 C15 49 19 53 23 56 C17 53 14 55 17 60
+          C20 65 26 66 30 67 C27 67 27 70 31 73 C38 76 46 71 43 58Z"
+          fill="url(#feathers)" stroke="#b3b6bd" stroke-width="1.35"/>
+        <path d="M35 53 C31 43 19 36 13 27 C12 37 21 50 28 56
+          C23 54 20 55 20 57 C23 60 30 63 34 66 C30 65 29 68 32 70
+          C39 70 42 62 35 53Z" fill="url(#feather-light)"/>
+        <path d="M18 49 Q23 55 30 58 M25 63 Q30 66 35 66" fill="none" stroke="#aeb3bc" stroke-width="1" opacity=".64"/>
+      </g>
+    </g>
+  </defs>
+
+  <use href="#left-wings"/>
+  <use href="#left-wings" transform="translate(128 0) scale(-1 1)"/>
+
+  <circle cx="64" cy="73.5" r="34.8" fill="url(#face)" stroke="#cb731b" stroke-width="1.2"/>
+  <ellipse cx="43.5" cy="81" rx="11.5" ry="8" fill="url(#bloom)"/>
+  <ellipse cx="84.5" cy="81" rx="11.5" ry="8" fill="url(#bloom)"/>
+  <path d="M47 52 Q54 47 62 47" fill="none" stroke="#fff9c3" stroke-width="2.2" stroke-linecap="round" opacity=".45"/>
+  <path d="M43.8 59.4 Q48.3 56.4 53.6 58.7 M74.4 58.7 Q79.7 56.4 84.2 59.4"
+    fill="none" stroke="#99602c" stroke-width="1.85" stroke-linecap="round"/>
+  <g fill="url(#eyes)">
+    <circle cx="49.2" cy="68.5" r="5.4"/>
+    <circle cx="78.8" cy="68.5" r="5.4"/>
+  </g>
+  <g fill="#11254c">
+    <circle cx="49.2" cy="68.5" r="2.75"/>
+    <circle cx="78.8" cy="68.5" r="2.75"/>
+  </g>
+  <g fill="#f4fbff">
+    <circle cx="48" cy="67" r="1.15"/>
+    <circle cx="77.6" cy="67" r="1.15"/>
+  </g>
+  <path d="M55 83.6 Q64 90.8 73 83.6" fill="none" stroke="#84402a" stroke-width="2.7" stroke-linecap="round"/>
+
+  <g fill="none">
+    <ellipse cx="64" cy="29.8" rx="32" ry="8.8" stroke="#a96920" stroke-width="7.2"/>
+    <ellipse cx="64" cy="28.4" rx="32" ry="8.8" stroke="url(#gold)" stroke-width="6.2"/>
+    <path d="M37 24.3 Q47 19.6 64 19.6 Q81 19.6 91 24.3" stroke="#fff5bd"
+      stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+</svg>

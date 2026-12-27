@@ -4,13 +4,15 @@
 
 Dream Emojis is a custom subset of emoji designed for use across all personal projects by Auriel Solaris (Debaditya Malakar). Building the collection will take time. New designs will follow the needs of those projects, and the collection may never cover the full Unicode emoji set.
 
-Dream Emojis uses bold contours and simple shapes that stay readable at small sizes. The collection has eleven base emojis and sixteen variants. Each of the twenty-seven designs has eight transparent PNGs, all embedded in one TrueType font.
+Dream Emojis uses bold contours and simple shapes that stay readable at small sizes. The collection has twelve base emojis and sixteen variants. Each of the twenty-eight designs has eight transparent PNGs, all embedded in one TrueType font.
 
 ## New in [v0.1.3](https://github.com/AurielSolaris/Dream-Emoji/releases/tag/v0.1.3)
 
-![Ophanim](png/ophanim/ophanim-128.png)
+| Smiling Face with Halo | Ophanim |
+| --- | --- |
+| ![Smiling Face with Halo](png/smiling-face-with-halo/smiling-face-with-halo-128.png) | ![Ophanim](png/ophanim/ophanim-128.png) |
 
-Ophanim has a blue central eye, two gold rings, and six wings. In Dream Emojis, it uses the private-use code point U+E040.
+😇 Smiling Face with Halo has blue eyes, a gold halo, and six wings. Ophanim has a blue central eye, two gold rings, and six wings. In Dream Emojis, Ophanim uses the private-use code point U+E040.
 
 ## New in [v0.1.2](https://github.com/AurielSolaris/Dream-Emoji/releases/tag/v0.1.2)
 
@@ -41,6 +43,7 @@ Download `DreamEmojis.ttf` from [GitHub Releases](https://github.com/AurielSolar
 | 🤶 Mrs. Claus | U+1F936 | F0 9F A4 B6 | Default |
 | 🎉 Party Popper | U+1F389 | F0 9F 8E 89 | Default |
 | Ophanim | U+E040 | EE 81 80 | Default |
+| 😇 Smiling Face with Halo | U+1F607 | F0 9F 98 87 | Default |
 | 🙂 Slightly smiling face | U+1F642 | F0 9F 99 82 | Default |
 | Smile · Light | U+E010 | EE 80 90 | ss04 |
 | Smile · Medium-light | U+E011 | EE 80 91 | ss05 |
