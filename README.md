@@ -1,10 +1,16 @@
-# Dream Emojis v0.1.1
+# Dream Emojis v0.1.2
 
 [Download the color TTF](https://github.com/AurielSolaris/Dream-Emoji/releases/latest/download/DreamEmojis.ttf) · [Browse the SVGs](svg/) · [PNG exports](png/) · [Metadata](metadata.json)
 
 Dream Emojis is a custom subset of emoji designed for use across all personal projects by Auriel Solaris (Debaditya Malakar). Building the collection will take time. New designs will follow the needs of those projects, and the collection may never cover the full Unicode emoji set.
 
-Dream Emojis uses bold contours, flat colors and simple shapes that stay readable at small sizes. The collection currently has six base emojis and sixteen variants. Each of the twenty-two designs has eight transparent PNGs, all embedded in one TrueType font.
+Dream Emojis uses bold contours and simple shapes that stay readable at small sizes. The collection has ten base emojis and sixteen variants. Each of the twenty-six designs has eight transparent PNGs, all embedded in one TrueType font.
+
+## New in [v0.1.2](https://github.com/AurielSolaris/Dream-Emoji/releases/tag/v0.1.2)
+
+| Snowflake | Santa Claus | Mrs. Claus | Party Popper |
+| --- | --- | --- | --- |
+| ![Snowflake](png/snowflake/snowflake-128.png) | ![Santa Claus](png/santa-claus/santa-claus-128.png) | ![Mrs. Claus](png/mrs-claus/mrs-claus-128.png) | ![Party Popper](png/party-popper/party-popper-128.png) |
 
 ## New in [v0.1.1](https://github.com/AurielSolaris/Dream-Emoji/releases/tag/v0.1.1)
 
@@ -24,6 +30,10 @@ Download `DreamEmojis.ttf` from [GitHub Releases](https://github.com/AurielSolar
 | ⚙️ Gear | U+2699 U+FE0F | E2 9A 99 EF B8 8F | Default |
 | 💀 Skull | U+1F480 | F0 9F 92 80 | Default |
 | 🗿 Moai | U+1F5FF | F0 9F 97 BF | Default |
+| ❄️ Snowflake | U+2744 U+FE0F | E2 9D 84 EF B8 8F | Default |
+| 🎅 Santa Claus | U+1F385 | F0 9F 8E 85 | Default |
+| 🤶 Mrs. Claus | U+1F936 | F0 9F A4 B6 | Default |
+| 🎉 Party Popper | U+1F389 | F0 9F 8E 89 | Default |
 | 🙂 Slightly smiling face | U+1F642 | F0 9F 99 82 | Default |
 | Smile · Light | U+E010 | EE 80 90 | ss04 |
 | Smile · Medium-light | U+E011 | EE 80 91 | ss05 |
