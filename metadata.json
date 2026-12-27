@@ -1,9 +1,9 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "counts": {
-    "emoji": 10,
-    "svg": 26,
-    "png": 208,
+    "emoji": 11,
+    "svg": 27,
+    "png": 216,
     "variants": 16
   },
   "emojis": {
@@ -276,6 +276,25 @@
       "utf8": "F0 9F A4 93",
       "private_use": false,
       "variant_count": 6
+    },
+    "ophanim": {
+      "variants": [],
+      "svg": "svg/ophanim.svg",
+      "png": {
+        "32": "png/ophanim/ophanim-32.png",
+        "48": "png/ophanim/ophanim-48.png",
+        "64": "png/ophanim/ophanim-64.png",
+        "92": "png/ophanim/ophanim-92.png",
+        "128": "png/ophanim/ophanim-128.png",
+        "256": "png/ophanim/ophanim-256.png",
+        "512": "png/ophanim/ophanim-512.png",
+        "1024": "png/ophanim/ophanim-1024.png"
+      },
+      "text": "",
+      "unicode": "U+E040",
+      "utf8": "EE 81 80",
+      "private_use": true,
+      "variant_count": 0
     },
     "party-popper": {
       "variants": [],
