@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128">
+  <title>Mrs. Claus</title>
+  <defs>
+    <path id="brim" d="M26 42 Q25 36 32 33 Q36 30 43 31 Q50 27 58 29
+      Q66 26 74 30 Q82 28 88 32 Q96 33 98 40 Q100 46 95 49 Q91 52 85 49
+      Q79 50 74 47 Q68 49 62 46 Q56 49 50 47 Q44 50 39 49 Q34 53 29 50 Q25 48 26 42Z"/>
+  </defs>
+  <path fill="#fff" stroke="#12141b" stroke-width="6.5" stroke-linejoin="round"
+    d="M34 49 Q44 41 62 42 Q81 41 91 50 Q97 57 97 68
+    Q97 75 100 82 Q100 89 94 92 Q94 99 84 101 Q77 104 70 104
+    Q63 106 56 104 Q48 104 41 101 Q31 99 30 93 Q23 89 24 82
+    Q28 75 27 67 Q27 56 34 49Z"/>
+  <g stroke="#12141b" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#ed3528" d="M27 43 Q30 21 49 13 Q65 6 84 13 Q101 18 107 32
+      L111 42 Q104 48 97 43 Q91 29 81 28 L82 40 Q58 34 27 43Z"/>
+  </g>
+  <path fill="#ffc640" d="M37 53 Q45 45 62 45 Q79 45 88 53 L88 68
+    Q88 84 79 93 Q69 102 62 102 Q54 102 45 93 Q36 84 36 69Z"/>
+  <path d="M45 58 Q49 56 54 57 M70 57 Q75 56 79 58"
+    fill="none" stroke="#a36632" stroke-width="1.65" stroke-linecap="round"/>
+  <g fill="#12141b">
+    <ellipse cx="50" cy="66" rx="3.55" ry="4.55"/>
+    <ellipse cx="74" cy="66" rx="3.55" ry="4.55"/>
+    <path d="M47 66 Q44 65 44 62 Q46 64 49 63Z M77 66 Q80 65 80 62 Q78 64 75 63Z"/>
+  </g>
+  <g fill="#fff">
+    <circle cx="50" cy="66" r="1.25"/>
+    <circle cx="74" cy="66" r="1.25"/>
+  </g>
+  <ellipse cx="43.5" cy="74" rx="4.7" ry="2.8" fill="#f58e61"/>
+  <ellipse cx="80.5" cy="74" rx="4.7" ry="2.8" fill="#f58e61"/>
+  <ellipse cx="62" cy="73" rx="3.6" ry="2.6" fill="#ed893e"/>
+  <path fill="#be4a4a" d="M54 82 Q59 83 62 81.5 Q65 83 70 82 Q68 89 62 89 Q56 89 54 82Z"/>
+  <g fill="#fcfcfc" stroke="#12141b" stroke-width="5.25" stroke-linejoin="round">
+    <use href="#brim"/>
+    <circle cx="108" cy="47" r="10.2"/>
+  </g>
+</svg>
